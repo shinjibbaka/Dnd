@@ -1,0 +1,5 @@
+{
+  "name": "D&D AI Dungeon Master",
+  "description": "An immersive single-player Dungeons & Dragons experience powered by Gemini. Features a full character sheet, dynamic inventory, quest log, and narrative choices.",
+  "requestFramePermissions": []
+}
